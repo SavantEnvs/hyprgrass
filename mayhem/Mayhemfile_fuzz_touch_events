@@ -1,0 +1,9 @@
+project: savantenvs/hyprgrass
+target: fuzz_touch_events
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_touch_events/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/build/fuzz_touch_events
+    libfuzzer: true
+    timeout: 5

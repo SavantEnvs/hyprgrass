@@ -1,0 +1,9 @@
+project: savantenvs/hyprgrass
+target: fuzz_pattern_string
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_pattern_string/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/build/fuzz_pattern_string
+    libfuzzer: true
+    timeout: 5
